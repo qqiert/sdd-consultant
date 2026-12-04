@@ -4,7 +4,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
-HOST = "127.0.0.1"
+HOST = "0.0.0.0"
 PORT = int(os.environ.get("PORT", "8000"))
 API_KEY = os.environ.get("OPENROUTER_API_KEY")
 MODEL = os.environ.get("OPENROUTER_MODEL", "openrouter/free")
